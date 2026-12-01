@@ -1,17 +1,33 @@
 {
   "user": "htlin222",
-  "fetchedAt": "2026-11-30T04:00:55.514Z",
+  "fetchedAt": "2026-12-01T04:02:22.614Z",
   "count": 168,
   "medicalCount": 79,
   "itCount": 89,
   "repos": [
+    {
+      "name": "CCChange",
+      "description": "每日一則 Claude Code changelog 中文講義，由 Claude Code 自動出刊",
+      "language": "Astro",
+      "stars": 2,
+      "forks": 2,
+      "pushedAt": "2026-12-01T00:30:08Z",
+      "createdAt": "2026-08-02T06:03:36Z",
+      "topics": [],
+      "url": "https://github.com/htlin222/CCChange",
+      "homepage": "https://htlin222.github.io/CCChange/",
+      "license": null,
+      "defaultBranch": "main",
+      "category": "it",
+      "readmeExcerpt": "CCChange 每日一則 Claude Code changelog 中文講義，由 Claude Code 自己出刊。 👉 https://htlin222.github.io/CCChange/ [](https://htlin222.github.io/CCChange/) [](https://github.com/htlin222/CCChange/actions/workflows/ci.yml) [](https://github.com/htlin222/CCChange/actions/workflows/deploy.yml) []…"
+    },
     {
       "name": "type-my-own",
       "description": "Self-hosted typing practice with EPUB books, Markdown, and pasted text. Offline reading, typing drills, and spaced-repetition vocabulary.",
       "language": "TypeScript",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-11-30T03:48:45Z",
+      "pushedAt": "2026-11-30T04:05:12Z",
       "createdAt": "2026-11-29T07:11:16Z",
       "topics": [
         "cloudflare-pages",
@@ -34,28 +50,12 @@
       "readmeExcerpt": "Type My Own A self-hosted typing practice app that turns your EPUB books, text files, Markdown, and pasted passages into typing exercises. Build speed and accuracy by retyping material you want to read, then pick up at the same paragraph on another device. [](https://github.com/h…"
     },
     {
-      "name": "CCChange",
-      "description": "每日一則 Claude Code changelog 中文講義，由 Claude Code 自動出刊",
-      "language": "Astro",
-      "stars": 2,
-      "forks": 2,
-      "pushedAt": "2026-11-30T00:20:31Z",
-      "createdAt": "2026-08-02T06:03:36Z",
-      "topics": [],
-      "url": "https://github.com/htlin222/CCChange",
-      "homepage": "https://htlin222.github.io/CCChange/",
-      "license": null,
-      "defaultBranch": "main",
-      "category": "it",
-      "readmeExcerpt": "CCChange 每日一則 Claude Code changelog 中文講義，由 Claude Code 自己出刊。 👉 https://htlin222.github.io/CCChange/ [](https://htlin222.github.io/CCChange/) [](https://github.com/htlin222/CCChange/actions/workflows/ci.yml) [](https://github.com/htlin222/CCChange/actions/workflows/deploy.yml) []…"
-    },
-    {
       "name": "lin-hsiehting",
       "description": "Oncologist's clinical notes, medical education & research repository built with Astro + MDX on Cloudflare Pages — regulatory-compliant healthcare content with JSON-LD schema & AI optimization",
       "language": "MDX",
       "stars": 3,
       "forks": 1,
-      "pushedAt": "2026-11-29T04:00:49Z",
+      "pushedAt": "2026-11-30T04:01:00Z",
       "createdAt": "2026-05-10T14:51:34Z",
       "topics": [
         "astro",
