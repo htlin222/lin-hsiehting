@@ -1,6 +1,6 @@
 {
   "user": "htlin222",
-  "fetchedAt": "2026-12-05T04:01:15.038Z",
+  "fetchedAt": "2026-12-06T04:00:56.053Z",
   "count": 168,
   "medicalCount": 79,
   "itCount": 89,
@@ -11,7 +11,7 @@
       "language": "Astro",
       "stars": 2,
       "forks": 2,
-      "pushedAt": "2026-12-05T00:18:26Z",
+      "pushedAt": "2026-12-06T00:16:57Z",
       "createdAt": "2026-08-02T06:03:36Z",
       "topics": [],
       "url": "https://github.com/htlin222/CCChange",
@@ -27,7 +27,7 @@
       "language": "MDX",
       "stars": 3,
       "forks": 1,
-      "pushedAt": "2026-12-04T04:01:44Z",
+      "pushedAt": "2026-12-05T04:01:20Z",
       "createdAt": "2026-05-10T14:51:34Z",
       "topics": [
         "astro",
